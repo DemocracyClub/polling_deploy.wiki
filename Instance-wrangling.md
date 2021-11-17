@@ -1,5 +1,8 @@
 If you launch an instance from (eg) an imported-db ami there are a few hoops to jump through.
 
+## spot instances not available
+
+- Sometimes wait times for these are really painful. Either bump the price in packer.json, but this won't help if there's no availability, or the instance is pulled out from under you - can cause a SockOpt error. In this case just delete the line and packer will fall back to asking for an on demand instance.
 
 ## db
 
