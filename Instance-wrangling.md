@@ -18,3 +18,12 @@ make sure you've set a tag like `Env: test` in the AWS console.
 ## IAM role
 
 This should be set to `packer-ami-builder`
+
+## Restart Gunicorn
+
+`sudo service polling_stations_gunicorn.service restart`
+
+## Logs
+
+Papertrail
+and `sudo journalctl -u polling_stations_gunicorn`
